@@ -10,7 +10,7 @@
 <!-- paging -->
 [#if PAGES#]
 <table border=0>
-<td align=right><b>Pages:</b>&nbsp;</td>
+<td align=right><b><#LANG_PAGES#>:</b>&nbsp;</td>
 [#begin PREVPAGE#]<td><a href="?view_mode=<#VIEW_MODE#>&mode=<#MODE#>&save_qry=1&page=[#NUM#]">&lt;&lt;&lt;</a></td>[#end PREVPAGE#]
 <td>
 [#begin PAGES#]
@@ -27,8 +27,8 @@
  <thead>
  <tr>
   <th><#LANG_TITLE#></th>
-  <th>KEY #</th>
-  <th>Remote ID</th>
+  <th><#LANG_LIVOLOREMOTE_KEY_SHORT#></th>
+  <th><#LANG_LIVOLOREMOTE_REMOTE_ID#></th>
   <th>&nbsp;</th>
   <th>&nbsp;</th>
  </tr>
@@ -62,14 +62,14 @@
   [#endif#]
  </td>
  <td>
-  <a href="?sendon=[#ID#]" class="btn btn-default">ON</a>
-  <a href="?sendoff=[#ID#]" class="btn btn-default">OFF</a>
+  <a href="?sendon=[#ID#]" class="btn btn-default"><#LANG_ON#></a>
+  <a href="?sendoff=[#ID#]" class="btn btn-default"><#LANG_OFF#></a>
  </td>
  <td width="1%" nowrap>
   <div>
   [#if "<#ACTION#>"=="admin"#]
-   <a href="?view_mode=edit_livolokeys&id=[#ID#]" class="btn btn-default" title="Edit"><i class="glyphicon glyphicon-pencil"></i></a>
-    <a href="?view_mode=delete_livolokeys&id=[#ID#]" onClick="return confirm('Are you sure? Please confirm.')" class="btn btn-default" title="Delete"><i class="glyphicon glyphicon-remove"></i></a>
+   <a href="?view_mode=edit_livolokeys&id=[#ID#]" class="btn btn-default" title="<#LANG_EDIT#>"><i class="glyphicon glyphicon-pencil"></i></a>
+    <a href="?view_mode=delete_livolokeys&id=[#ID#]" onClick="return confirm('<#LANG_ARE_YOU_SURE#>')" class="btn btn-default" title="<#LANG_DELETE#>"><i class="glyphicon glyphicon-remove"></i></a>
   [#endif ACTION#]
   </div>
  </td>
@@ -84,7 +84,7 @@
 <!-- paging -->
 [#if PAGES#]
 <table border=0>
-<td align=right><b>Pages:</b>&nbsp;</td>
+<td align=right><b><#LANG_PAGES#>:</b>&nbsp;</td>
 [#begin PREVPAGE#]<td><a href="?view_mode=<#VIEW_MODE#>&mode=<#MODE#>&save_qry=1&page=[#NUM#]">&lt;&lt;&lt;</a></td>[#end PREVPAGE#]
 <td>
 [#begin PAGES#]
