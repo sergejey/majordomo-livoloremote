@@ -124,7 +124,7 @@ function admin(&$out) {
    global $api_url;
    $this->config['API_URL']=$api_url;
    $this->saveConfig();
-   $this->redirect("?ok_msg=".LANG_DATA_HAS_BEEN_SAVED);
+   $this->redirect("?ok_msg=".LANG_DATA_SAVED);
  }
  if (isset($this->data_source) && !$_GET['data_source'] && !$_POST['data_source']) {
   $out['SET_DATASOURCE']=1;
